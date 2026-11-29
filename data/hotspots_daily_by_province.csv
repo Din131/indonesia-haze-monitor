@@ -1284,11 +1284,13 @@ date_wib,province,hotspots,high_confidence
 2026-11-29,Jawa Timur,1,0
 2026-11-29,Kalimantan Selatan,33,0
 2026-11-29,Kalimantan Timur,44,0
-2026-11-29,Luar Indonesia,17,0
-2026-11-29,Maluku,8,0
-2026-11-29,Maluku Utara,17,0
+2026-11-29,Luar Indonesia,113,2
+2026-11-29,Maluku,15,0
+2026-11-29,Maluku Utara,27,1
 2026-11-29,Nusa Tenggara Barat,2,0
 2026-11-29,Nusa Tenggara Timur,3,0
+2026-11-29,Papua,459,5
+2026-11-29,Papua Barat,1,0
 2026-11-29,Sulawesi Selatan,15,0
 2026-11-29,Sulawesi Tengah,6,0
 2026-11-29,Sulawesi Tenggara,25,0
