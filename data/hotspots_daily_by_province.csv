@@ -1402,13 +1402,13 @@ date_wib,province,hotspots,high_confidence
 2026-12-04,Kalimantan Utara,10,0
 2026-12-04,Kepulauan Bangka Belitung,1,0
 2026-12-04,Lampung,1,0
-2026-12-04,Luar Indonesia,87,4
-2026-12-04,Maluku,4,0
-2026-12-04,Maluku Utara,16,0
+2026-12-04,Luar Indonesia,89,4
+2026-12-04,Maluku,5,0
+2026-12-04,Maluku Utara,33,0
 2026-12-04,Nusa Tenggara Barat,3,0
 2026-12-04,Nusa Tenggara Timur,9,0
-2026-12-04,Papua,142,5
-2026-12-04,Papua Barat,2,0
+2026-12-04,Papua,179,7
+2026-12-04,Papua Barat,5,0
 2026-12-04,Riau,5,0
 2026-12-04,Sulawesi Barat,22,2
 2026-12-04,Sulawesi Selatan,22,0
@@ -1416,3 +1416,28 @@ date_wib,province,hotspots,high_confidence
 2026-12-04,Sulawesi Tenggara,50,1
 2026-12-04,Sulawesi Utara,10,0
 2026-12-04,Sumatera Selatan,6,0
+2026-12-05,Aceh,3,0
+2026-12-05,Banten,2,0
+2026-12-05,Bengkulu,1,0
+2026-12-05,Gorontalo,5,1
+2026-12-05,Jambi,1,0
+2026-12-05,Jawa Barat,6,0
+2026-12-05,Jawa Tengah,6,0
+2026-12-05,Jawa Timur,9,0
+2026-12-05,Kalimantan Selatan,5,0
+2026-12-05,Kalimantan Timur,21,0
+2026-12-05,Kalimantan Utara,2,0
+2026-12-05,Kepulauan Bangka Belitung,9,1
+2026-12-05,Luar Indonesia,106,4
+2026-12-05,Maluku,27,1
+2026-12-05,Maluku Utara,21,0
+2026-12-05,Nusa Tenggara Barat,9,0
+2026-12-05,Nusa Tenggara Timur,3,0
+2026-12-05,Papua,322,23
+2026-12-05,Papua Barat,25,1
+2026-12-05,Sulawesi Barat,2,0
+2026-12-05,Sulawesi Selatan,18,0
+2026-12-05,Sulawesi Tengah,27,0
+2026-12-05,Sulawesi Tenggara,36,0
+2026-12-05,Sulawesi Utara,13,1
+2026-12-05,Sumatera Selatan,16,0
