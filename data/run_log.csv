@@ -207,3 +207,4 @@ run_at_utc,hotspots_fetched,hotspots_7d,aq_rows,status,error
 2026-12-24T18:51+00:00,380,2049,864,success,
 2026-12-25T01:23+00:00,301,2176,864,success,
 2026-12-25T10:42+00:00,0,0,0,failed at hotspots: RuntimeError,no FIRMS source could be read; VIIRS_SNPP_NRT: request failed after 3 attempts: URLError | VIIRS_NOAA20_NRT: request failed after 3 attempts: URLError | VIIRS_NOAA21_NRT: request failed after 3 attempts: URLError
+2026-12-25T18:45+00:00,462,1852,864,success,
