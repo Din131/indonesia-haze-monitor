@@ -225,3 +225,4 @@ run_at_utc,hotspots_fetched,hotspots_7d,aq_rows,status,error
 2026-12-30T17:04+00:00,334,1699,864,success,
 2026-12-30T23:41+00:00,418,1701,864,success,
 2026-12-31T06:36+00:00,199,1541,864,success,
+2026-12-31T17:17+00:00,321,0,0,failed at wind: RuntimeError,request failed after 3 attempts: HTTPError
